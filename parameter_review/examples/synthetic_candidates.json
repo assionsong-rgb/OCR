@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.1",
+  "project_id": "SYNTHETIC-DEMO-001",
+  "data_classification": "synthetic_only",
+  "confidence_threshold": 0.9,
+  "requirements": [
+    {"field": "board_thickness", "scope": "board"},
+    {"field": "layer_count", "scope": "board"},
+    {"field": "copper_thickness", "scope": "outer_top_finished"},
+    {"field": "impedance", "scope": "USB_differential"}
+  ],
+  "candidates": [
+    {
+      "candidate_id": "demo-1", "field": "board_thickness", "scope": "board",
+      "raw_text": "板厚 1.6 mm", "raw_value": "1.6", "unit": "mm",
+      "language": "zh", "confidence": 0.99,
+      "source": {"document_id": "synthetic_order", "page": 1, "locator": "table1.row2", "bbox": [10, 20, 200, 50]}
+    },
+    {
+      "candidate_id": "demo-2", "field": "board_thickness", "scope": "board",
+      "raw_text": "Board thickness 1.2 mm", "raw_value": "1.2", "unit": "mm",
+      "language": "en", "confidence": 0.98,
+      "source": {"document_id": "synthetic_spec", "page": 2, "locator": "table3.row1", "bbox": [10, 40, 300, 70]}
+    },
+    {
+      "candidate_id": "demo-3", "field": "copper_thickness", "scope": "outer_top_finished",
+      "raw_text": "成品铜厚 35 μm", "raw_value": "35", "unit": "μm",
+      "language": "zh", "confidence": 0.97,
+      "source": {"document_id": "synthetic_order", "page": 1, "locator": "table1.row3", "bbox": [10, 70, 200, 100]}
+    },
+    {
+      "candidate_id": "demo-4", "field": "impedance", "scope": "USB_differential",
+      "raw_text": "Differential impedance 90 Ω", "raw_value": "90", "unit": "Ω",
+      "language": "en", "confidence": 0.62,
+      "source": {"document_id": "synthetic_spec", "page": 2, "locator": "table3.row2", "bbox": [10, 90, 300, 120]}
+    }
+  ]
+}
